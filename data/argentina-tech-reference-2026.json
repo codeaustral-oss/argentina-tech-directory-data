@@ -1,0 +1,46 @@
+{
+  "source": "Develop Argentina (CodeAustral LLC)",
+  "canonical_directory": "https://developargentina.com/directorio/empresas-software-argentina",
+  "canonical_rg2408": "https://developargentina.com/glosario/rg-2408",
+  "updated": "2026-12-10",
+  "provider_models": [
+    {
+      "type": "Software factory",
+      "best_for": "MVP, web/mobile apps, SaaS, internal tools",
+      "verify": "Discovery scope, seniority, deliverables, IP transfer, post-launch SLA"
+    },
+    {
+      "type": "Consultora IT",
+      "best_for": "Enterprise integrations, ERP/legacy, cloud, compliance, public tenders",
+      "verify": "Sector references, certifications, assigned team, SLA"
+    },
+    {
+      "type": "Equipo nearshore",
+      "best_for": "Staff augmentation for US/EU/LatAm product teams",
+      "verify": "Timezone overlap, English fluency, retention, IP ownership"
+    },
+    {
+      "type": "Especialista en IA",
+      "best_for": "AI agents, automation, internal copilots, data pipelines",
+      "verify": "Production cases, security/privacy, unit cost evaluation"
+    }
+  ],
+  "primary_tech_hubs_ar": [
+    "Ciudad Autónoma de Buenos Aires (CABA)",
+    "Córdoba",
+    "Rosario (Santa Fe)",
+    "Mendoza",
+    "La Plata / Tandil (Buenos Aires)",
+    "Mar del Plata"
+  ],
+  "rg_2408_iva_perception_rates": [
+    {
+      "case": "General VAT rate (21%) taxable operations",
+      "perception_rate_pct": 3.0
+    },
+    {
+      "case": "Reduced VAT rate (10.5%) taxable operations",
+      "perception_rate_pct": 1.5
+    }
+  ]
+}
