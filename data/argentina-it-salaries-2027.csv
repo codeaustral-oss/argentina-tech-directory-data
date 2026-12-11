@@ -1,0 +1,6 @@
+seniority,experience_years,local_gross_usd_equiv_min,local_gross_usd_equiv_max,contractor_bilingual_usd_min,contractor_bilingual_usd_max,employer_all_in_multiplier,notes
+"Trainee / Junior","0-2",900,1600,1500,2500,1.38,"Scoped tasks, automated tests, Git hygiene"
+"Semi-Senior (Ssr)","2-5",1700,2900,2800,4800,1.38,"End-to-end feature ownership, APIs, DB, production debugging"
+"Senior (Sr)","5-8",2800,4600,4800,7500,1.38,"Architecture, security/payment review, observability, mentoring"
+"Staff / Tech Lead","8+",4200,6800,7000,10500,1.38,"Cross-team technical tradeoffs, reliability, FinOps, product impact"
+"Engineering Manager / CTO","8-12+",5000,8500,8500,13000,1.40,"Engineering strategy, hiring, compliance, delivery ownership"

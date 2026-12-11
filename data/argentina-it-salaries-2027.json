@@ -1,0 +1,48 @@
+{
+  "dataset": "Argentina IT & Software Developer Salary Reference Bands (2027)",
+  "updated": "2026-12-11",
+  "source": "Develop Argentina (CodeAustral LLC)",
+  "canonical_guide": "https://developargentina.com/blog/cuanto-gana-programador-argentina-2027",
+  "interactive_calculator": "https://developargentina.com/herramientas/calculadora-sueldo-programador-2027",
+  "methodology_notes": "Indicative monthly market bands expressed in USD-equivalent for inflation/FX comparability in Argentina, cross-referenced with active hiring ranges and historical CESSI/OPSSI and Sysarmy public survey methodology. Local employment includes 13th-month SAC (+8.33%) and employer social security contributions (~24-33%).",
+  "bands": [
+    {
+      "seniority": "Trainee / Junior",
+      "experience_years": "0-2",
+      "local_gross_usd_equiv_monthly": [900, 1600],
+      "contractor_bilingual_usd_monthly": [1500, 2500]
+    },
+    {
+      "seniority": "Semi-Senior (Ssr)",
+      "experience_years": "2-5",
+      "local_gross_usd_equiv_monthly": [1700, 2900],
+      "contractor_bilingual_usd_monthly": [2800, 4800]
+    },
+    {
+      "seniority": "Senior (Sr)",
+      "experience_years": "5-8",
+      "local_gross_usd_equiv_monthly": [2800, 4600],
+      "contractor_bilingual_usd_monthly": [4800, 7500]
+    },
+    {
+      "seniority": "Staff / Tech Lead",
+      "experience_years": "8+",
+      "local_gross_usd_equiv_monthly": [4200, 6800],
+      "contractor_bilingual_usd_monthly": [7000, 10500]
+    },
+    {
+      "seniority": "Engineering Manager / CTO",
+      "experience_years": "8-12+",
+      "local_gross_usd_equiv_monthly": [5000, 8500],
+      "contractor_bilingual_usd_monthly": [8500, 13000]
+    }
+  ],
+  "stack_premiums_pct": [
+    { "specialty": "Applied AI & Agents (Python/TypeScript/MCP)", "premium_min_pct": 20, "premium_max_pct": 35 },
+    { "specialty": "Cloud, DevOps & SRE", "premium_min_pct": 15, "premium_max_pct": 25 },
+    { "specialty": "AppSec / Cybersecurity", "premium_min_pct": 15, "premium_max_pct": 30 },
+    { "specialty": "Distributed Backend (Go/Rust/Node/Python/Java)", "premium_min_pct": 10, "premium_max_pct": 20 },
+    { "specialty": "Native Mobile (Swift/iOS, Kotlin/Android)", "premium_min_pct": 10, "premium_max_pct": 20 },
+    { "specialty": "Full-Stack Product (Next.js/React/PostgreSQL)", "premium_min_pct": 0, "premium_max_pct": 10 }
+  ]
+}

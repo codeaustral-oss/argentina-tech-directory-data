@@ -1,0 +1,27 @@
+{
+  "dataset": "Argentina RG 2408 (ARCA/AFIP) VAT Perception Technical Reference (2027)",
+  "updated": "2026-12-11",
+  "source": "Develop Argentina (CodeAustral LLC)",
+  "canonical_glossary": "https://developargentina.com/glosario/rg-2408",
+  "canonical_api_guide": "https://developargentina.com/blog/facturacion-electronica-arca-api-integracion-2027",
+  "interactive_calculator": "https://developargentina.com/herramientas/calculadora-rg-2408",
+  "rates": [
+    {
+      "operation_vat_rate_pct": 21.0,
+      "rg_2408_perception_rate_pct": 3.0,
+      "applies_to": "Responsable Inscripto buyers when seller is designated perception agent"
+    },
+    {
+      "operation_vat_rate_pct": 10.5,
+      "rg_2408_perception_rate_pct": 1.5,
+      "applies_to": "Reduced-rate taxable operations (10.5% VAT) to Responsable Inscripto buyers"
+    }
+  ],
+  "wsfev1_tributos_reference": {
+    "service": "WSFEv1",
+    "block": "Tributos",
+    "recommended_fields": ["Id", "Desc", "BaseImp", "Alic", "Importe"],
+    "decimal_precision_rule": "Always compute using integer cents or exact decimal arithmetic so ImpTotal == ImpTotConc + ImpNeto + ImpOpEx + ImpTrib + ImpIVA"
+  },
+  "disclaimer": "Verify current minimum perception threshold and agent exclusions directly in official ARCA regulations with a licensed Argentine accountant."
+}

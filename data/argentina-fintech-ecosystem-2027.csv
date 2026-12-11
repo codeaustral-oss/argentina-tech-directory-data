@@ -1,0 +1,8 @@
+vertical,focus,notable_players,regulators,opportunity_2027
+"Digital Wallets & PSP","Interoperable QR payments, instant transfers, yield accounts","Mercado Pago, Ualá, Naranja X, Personal Pay, MODO","BCRA (PSPCP), UIF, ARCA","Merchant loyalty, recurring billing, automated reconciliation"
+"Digital Banking","Mobile-first bank accounts, cards, personal & SMB loans","Brubank, Reba, Uilo (Ualá)","BCRA, UIF","SMB multi-currency accounts and productive credit"
+"Fintech Infrastructure / BaaS","Card issuing, payment rails, bill pay APIs across LATAM","Pomelo, Tapi, Prisma / Payway","BCRA, PCI-DSS","Embedded finance inside vertical B2B SaaS"
+"Digital Credit & BNPL","Alternative scoring, installment lending, merchant advances","Mercado Crédito, Naranja X, factoring platforms","BCRA, CNV","Real-time e-invoicing cashflow underwriting"
+"Crypto & Cross-Border Rails","USD/stablecoin settlements, global contractor payments","Lemon, Ripio, Belo, Buenbit","CNV (PSAV), UIF","B2B service exporter settlement and regional treasury"
+"Insurtech & WealthTech","On-demand insurance, mutual funds, retail brokerage","Balanz, IOL, Cocos","SSN, CNV","Checkout-embedded micro-insurance"
+"Treasury & Tax Automation","Multi-wallet reconciliation, ARCA API & RG 2408 automation","B2B SaaS & custom platforms","ARCA, BCRA","Automated closing across wallets, banks and e-invoices"

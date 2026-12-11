@@ -1,0 +1,5 @@
+tier,usd_min,usd_max,timeline_weeks_min,timeline_weeks_max,scope_summary
+"Validatable MVP",4500,9000,2,6,"1 core workflow, authentication, database, basic admin, store/web deployment"
+"Commercial SMB / Startup App",10000,28000,6,12,"iOS + Android, custom UX/UI, push notifications, Mercado Pago/Stripe/StoreKit, QA"
+"Marketplace / Mobile SaaS Platform",28000,65000,12,20,"Multi-role flows, real-time/geolocation, ERP/ARCA integrations, observability"
+"Enterprise / Regulated Fintech App",65000,150000,20,36,"BCRA/PCI-DSS compliance, biometric KYC, security audits, dedicated SLA"
